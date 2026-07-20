@@ -1,0 +1,10 @@
+name = "text-utils-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[vars]
+MAX_FREE_REQUESTS = "1000"
+RATE_LIMIT_WINDOW = "86400"
